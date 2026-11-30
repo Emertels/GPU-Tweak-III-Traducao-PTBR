@@ -30,12 +30,12 @@ Tradução PT-BR do **ASUS GPU Tweak III**, atualizada a partir do arquivo de lo
 
 1. [Sobre a tradução](#-sobre-a-tradução)
 2. [Versão compatível do programa](#-versão-compatível-do-programa)
-3. [Download](#-download)
-4. [Instalação pelo script](#-instalação-pelo-script)
-5. [Instalação manual](#-instalação-manual)
-6. [Restaurar o arquivo original](#-restaurar-o-arquivo-original)
-7. [Por que o arquivo se chama asengxml](#-por-que-o-arquivo-se-chama-asengxml)
-8. [Créditos](#-créditos)
+3. [Instalação pelo script](#-instalação-pelo-script)
+4. [Instalação manual](#-instalação-manual)
+5. [Restaurar o arquivo original](#-restaurar-o-arquivo-original)
+6. [Por que o arquivo se chama asengxml](#-por-que-o-arquivo-se-chama-asengxml)
+7. [Créditos & Licença](#-créditos--licença)
+8. [Sobre o Autor](#-sobre-o-autor)
 
 ---
 
@@ -51,16 +51,13 @@ Esta atualização foi preparada usando o arquivo de idioma da versão estável 
 
 O pacote não inclui o instalador do GPU Tweak III. A tradução continua válida para os textos e IDs já incluídos. Uma atualização do aplicativo pode reinstalar o arquivo inglês; basta executar o script novamente. A ASUS também pode adicionar novas chaves em versões futuras: isso não altera as chaves traduzidas existentes, mas textos novos podem aparecer em inglês até serem incluídos numa revisão da tradução.
 
-## 📦 Download
-
-Baixe `Traducao-GPU-Tweak-III-PTBR-v1.0.0.zip` na seção [Releases](https://github.com/Emertels/GPU-Tweak-III-Traducao-PTBR/releases/latest). O ZIP contém somente `Iniciar-Traducao.bat` e o arquivo XML da tradução; este README fica na página do repositório.
-
 ## 🚀 Instalação pelo script
 
-1. Extraia o ZIP para qualquer pasta ou unidade e mantenha os dois arquivos juntos.
-2. Dê dois cliques em `Iniciar-Traducao.bat`.
-3. Autorize a solicitação do Windows para executar com privilégios de administrador.
-4. Na janela gráfica, escolha **Instalar tradução** ou **Restaurar inglês**.
+1. Acesse a aba [Releases](https://github.com/Emertels/GPU-Tweak-III-Traducao-PTBR/releases) e baixe o pacote `Traducao-GPU-Tweak-III-PTBR-v1.0.0.zip`.
+2. Extraia o ZIP para qualquer pasta ou unidade e mantenha os dois arquivos juntos.
+3. Dê dois cliques em `Iniciar-Traducao.bat`.
+4. Autorize a solicitação do Windows para executar com privilégios de administrador.
+5. Na janela gráfica, escolha **Instalar tradução** ou **Restaurar inglês**.
 5. Se a instalação não estiver no caminho padrão, selecione a pasta do GPU Tweak III.
 
 O `.bat` funciona em qualquer pasta ou unidade, inclusive pendrive e disco externo. Ele procura automaticamente a instalação nas unidades conectadas; se necessário, permite selecionar a pasta. Qualquer arquivo `.xml` da tradução pode ficar ao lado do `.bat`, com qualquer nome. O instalador copia o conteúdo para a pasta do programa usando o nome obrigatório `aseng.xml`. Se não encontrar nenhum XML, exibirá: **“Tradução não localizada. Coloque o arquivo XML da tradução no mesmo diretório do instalador.”**
@@ -108,13 +105,19 @@ Entusiasta de tecnologia, informática, jogos, manutenção de sistemas e tradu�
 
 - [AI-Chat-Vault](https://github.com/Emertels/AI-Chat-Vault) — Backup portátil e recuperação de conversas locais de 20+ ferramentas e assistentes de IA.
 - [Antigravity — Tradução PT-BR](https://github.com/Emertels/Antigravity-Traducao-PTBR) — Localização completa do Google Antigravity Desktop para Português do Brasil.
+- [ASUS Network Monitor](https://github.com/Emertels/ASUS-Network-Monitor) — Monitor de rede e diagnóstico térmico em tempo real para roteadores ASUS no Windows e Android.
 - [Codex Router — Tradução PT-BR](https://github.com/Emertels/CodexRouter-Traducao-PTBR) — Pacote de tradução e localização do Codex Router Control Center em PT-BR.
 - [Cursor AI — Tradução PT-BR](https://github.com/Emertels/Cursor-Traducao-PTBR) — Localização completa e profunda do Cursor AI para Português do Brasil.
+- [Devin AI — Tradução PT-BR](https://github.com/Emertels/Devin-Traducao-PTBR) — Tradução e localização completa do Devin Desktop para Português do Brasil.
 - [GPU Tweak III — Tradução PT-BR](https://github.com/Emertels/GPU-Tweak-III-Traducao-PTBR) — Tradução em português brasileiro e instalador automatizado para ASUS GPU Tweak III.
+- [ICSee Desktop Viewer](https://github.com/Emertels/ICSee-Desktop-Viewer) — Aplicativo desktop moderno e portátil para visualização e controle de câmeras ICSee e ONVIF no Windows.
 - [Microsoft Photos Fix](https://github.com/Emertels/Microsoft-Photos-Fix) — Solução definitiva em PowerShell e C# para rota de inicialização rápida e visualização no app Fotos do Windows.
+- [Nocturne Dock](https://github.com/Emertels/NocturneDock) — Dock moderno, portátil e minimalista para Windows com múltiplos docks independentes.
 - [PSBBN-Translator](https://github.com/Emertels/PSBBN-Translator) — Suíte corporativa de tradução e localização para o PSBBN Definitive Project (PlayStation 2) em 40 idiomas.
+- [Silent Hill 4: The Room — Tradução PT-BR](https://github.com/Emertels/Silent-Hill-4-The-Room-Traducao-PTBR) — Tradução completa e definitiva em português brasileiro para PC.
 - [Silent Hill: Homecoming — Tradução PT-BR](https://github.com/Emertels/Silent-Hill-Homecoming-Traducao-PTBR) — Tradução e revisão completa do jogo para PC em português brasileiro.
 - [Suite-Emuladores](https://github.com/Emertels/Suite-Emuladores) — Suíte inteligente em PowerShell para download e atualização autônoma de 56 emuladores e frontends no Windows.
+- [Xbox 360 Controller Calibration Tool](https://github.com/Emertels/Xbox-360-Controller-Calibration-Tool) — Ferramenta profissional para calibração avançada de controles Xbox 360 no Windows.
 - [ZCode — Tradução PT-BR](https://github.com/Emertels/ZCode-Traducao-PTBR) — Tradução e localização completa do ZCode Desktop para Português do Brasil.
 
 ### 🌐 Conecte-se comigo & Comunidades Oficiais
