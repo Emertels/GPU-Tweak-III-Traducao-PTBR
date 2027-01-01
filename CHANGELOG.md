@@ -13,7 +13,7 @@ Atualização da tradução para o **ASUS GPU Tweak III v2.2.4.3** e melhorias g
   - Opção `Level Sense` em Configurações Gerais (`IDS="510030"`).
   - Botão `UNDERVOLT` na janela da curva VF (`IDS="243069"`).
 - Detecção automática da instalação no `Iniciar-Traducao.bat` usando pastas padrão, processo em execução, Registro do Windows e todas as unidades prontas (`Fixed` / `Removable`).
-- Painel de status na interface gráfica exibindo pasta detectada, versão instalada de `GPU Tweak III.exe`, arquivo XML PT-BR localizado (com contagem de linhas), idioma atual e estado do backup `_aseng.xml`.
+- Painel de status em tema escuro estilo ASUS/ROG (fundo grafite/obsidiana, apenas o botão principal em vermelho ROG, barra de título escura no Windows 10/11 e layout em duas colunas) exibindo pasta detectada, versão instalada de `GPU Tweak III.exe`, arquivo XML PT-BR localizado (com contagem de linhas), idioma atual e estado do backup `_aseng.xml`.
 - Validação de estrutura do arquivo XML de tradução (ignora XMLs não relacionados na mesma pasta) e detecção reforçada do arquivo inglês original com 4 marcadores distintos.
 - Mesclagem automática de compatibilidade para futuras versões da ASUS: chaves novas ainda ausentes no XML PT-BR são preservadas em inglês para evitar textos em branco.
 - Arquivo `CHANGELOG.md`.
@@ -26,7 +26,7 @@ Atualização da tradução para o **ASUS GPU Tweak III v2.2.4.3** e melhorias g
 - Divisão do payload compactado no `.bat` em blocos menores, mantendo cada linha com folga abaixo do limite de `8.191` caracteres do `cmd.exe` e do limite de `32.767` caracteres de `-EncodedCommand`.
 - Renomeação do arquivo de tradução no repositório e no pacote de `aseng.xml` para `PT-BR.xml` (o instalador aplica automaticamente como `aseng.xml`).
 - Padronização de “pasta do jogo” para “pasta do programa” no instalador e no `README.md`.
-- Atualização da imagem de destaque em `assets/gpu-tweak-iii-pt-br-destaque.jpg`.
+- Atualização da imagem de destaque em `assets/gpu-tweak-iii-pt-br-destaque.jpg` e da captura do instalador em `assets/interface-instalador-pt-br.png`.
 
 ### Corrigido
 - Erro de digitação em `IDS="60068"` (`" Esolha o perfil que você deseja importar"` → `"Escolha o perfil que você deseja importar"`).
