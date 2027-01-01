@@ -1,6 +1,6 @@
 # 🎮 ASUS GPU Tweak III — Tradução para Português do Brasil (PT-BR) 🇧🇷
 
-![Versão](https://img.shields.io/badge/Tradução-v1.0.0-blue?style=for-the-badge)
+![Versão](https://img.shields.io/badge/Tradução-v1.1.0-blue?style=for-the-badge)
 ![Idioma](https://img.shields.io/badge/Idioma-Português%20(Brasil)-green?style=for-the-badge)
 ![Licença](https://img.shields.io/badge/Licença-MIT-purple?style=for-the-badge)
 
@@ -41,30 +41,30 @@ Tradução PT-BR do **ASUS GPU Tweak III**, atualizada a partir do arquivo de lo
 
 ## 🌟 Sobre a tradução
 
-O pacote usa o arquivo inglês presente na instalação do GPU Tweak III 2.1.9.5 como estrutura de referência e aplica nele as traduções de `aseng-pt-br.xml` mantidas por Emerson Teles. O arquivo final mantém as 1.083 linhas do original. Foram traduzidas também as nove chaves novas, incluindo os avisos e opções de desligamento automático por sobrecorrente. As chaves antigas que não existem mais no arquivo inglês atual não são carregadas na versão final.
+O pacote usa o arquivo inglês presente na instalação do GPU Tweak III **2.2.4.3** como estrutura de referência e aplica nele as traduções mantidas por Emerson Teles (`PT-BR.xml`). O arquivo final mantém as **1.142 linhas** do original. Nesta revisão foram traduzidas as novas chaves da versão 2.2.4.3 (avisos de alteração de hardware/hotplug, títulos em duas linhas de organização do painel inicial, opção `Level Sense` e botão `UNDERVOLT`), além de pequenas correções de digitação e concordância. Chaves antigas que não existem mais no arquivo inglês atual não são carregadas na versão final.
 
 O arquivo de idioma se chama `aseng.xml` para que o programa o carregue. O conteúdo está em português brasileiro, mas o nome técnico original precisa ser preservado.
 
 ## 🧩 Versão compatível do programa
 
-Esta atualização foi preparada usando o arquivo de idioma da versão estável **2.1.9.5**, publicada pela ASUS em 18/09/2026. Baixe o programa pela [página oficial brasileira do ASUS GPU Tweak III](https://www.asus.com/campaign/GPU-Tweak-III/br).
+Esta atualização foi preparada usando o arquivo de idioma da versão **2.2.4.3**. Baixe o programa pela [página oficial brasileira do ASUS GPU Tweak III](https://www.asus.com/campaign/GPU-Tweak-III/br).
 
-O pacote não inclui o instalador do GPU Tweak III. A tradução continua válida para os textos e IDs já incluídos. Uma atualização do aplicativo pode reinstalar o arquivo inglês; basta executar o script novamente. A ASUS também pode adicionar novas chaves em versões futuras: isso não altera as chaves traduzidas existentes, mas textos novos podem aparecer em inglês até serem incluídos numa revisão da tradução.
+O pacote não inclui o instalador do GPU Tweak III. A tradução continua válida para os textos e IDs já incluídos. Uma atualização do aplicativo pode reinstalar o arquivo inglês; basta executar o script novamente. A ASUS também pode adicionar novas chaves em versões futuras: isso não altera as chaves traduzidas existentes, mas textos novos podem aparecer em inglês até serem incluídos numa revisão da tradução. Veja o histórico de mudanças no [CHANGELOG.md](CHANGELOG.md).
 
 ## 🚀 Instalação pelo script
 
-1. Acesse a aba [Releases](https://github.com/Emertels/GPU-Tweak-III-Traducao-PTBR/releases) e baixe o pacote `Traducao-GPU-Tweak-III-PTBR-v1.0.0.zip`.
+1. Acesse a aba [Releases](https://github.com/Emertels/GPU-Tweak-III-Traducao-PTBR/releases) e baixe o pacote `Traducao-GPU-Tweak-III-PTBR-v1.1.0.zip` (contém `Iniciar-Traducao.bat` e `PT-BR.xml`).
 2. Extraia o ZIP para qualquer pasta ou unidade e mantenha os dois arquivos juntos.
 3. Dê dois cliques em `Iniciar-Traducao.bat`.
 4. Autorize a solicitação do Windows para executar com privilégios de administrador.
 5. Na janela gráfica, escolha **Instalar tradução** ou **Restaurar inglês**.
-5. Se a instalação não estiver no caminho padrão, selecione a pasta do GPU Tweak III.
+6. Se a instalação não estiver no caminho padrão, selecione a pasta do GPU Tweak III.
 
-O `.bat` funciona em qualquer pasta ou unidade, inclusive pendrive e disco externo. Ele procura automaticamente a instalação nas unidades conectadas; se necessário, permite selecionar a pasta. Qualquer arquivo `.xml` da tradução pode ficar ao lado do `.bat`, com qualquer nome. O instalador copia o conteúdo para a pasta do programa usando o nome obrigatório `aseng.xml`. Se não encontrar nenhum XML, exibirá: **“Tradução não localizada. Coloque o arquivo XML da tradução no mesmo diretório do instalador.”**
+O `.bat` funciona em qualquer pasta ou unidade, inclusive pendrive e disco externo. Ele procura automaticamente a instalação (Registro do Windows, processo em execução e unidades conectadas); se necessário, permite selecionar a pasta. Qualquer arquivo `.xml` válido da tradução pode ficar ao lado do `.bat`, com qualquer nome. O instalador exibe a versão instalada, o idioma atual e o estado do backup, e copia o conteúdo para a pasta do programa usando o nome obrigatório `aseng.xml`. Em versões futuras com chaves novas ainda não traduzidas no XML PT-BR, o instalador preserva automaticamente essas chaves em inglês para evitar textos em branco. Se não encontrar nenhum XML válido, exibirá: **“Tradução não localizada. Coloque o arquivo XML da tradução no mesmo diretório do instalador.”**
 
 Ao instalar ou restaurar, o programa fecha antes de substituir o arquivo. Em seguida, escolha **Sim (S)** para abrir o GPU Tweak III atualizado ou **Não (N)** para fechar o instalador sem iniciar o programa.
 
-Na instalação, o script salva o arquivo inglês como `_aseng.xml` na própria pasta do jogo. Se uma atualização da ASUS colocar um `aseng.xml` inglês novo, ao instalar novamente o script atualiza o backup para preservar essa versão. Ao restaurar, o instalador copia `_aseng.xml` de volta para `aseng.xml` e apaga o backup temporário; uma instalação futura da tradução cria um novo backup.
+Na instalação, o script salva o arquivo inglês como `_aseng.xml` na própria pasta do programa. Se uma atualização da ASUS colocar um `aseng.xml` inglês novo, ao instalar novamente o script atualiza o backup para preservar essa versão. Ao restaurar, o instalador copia `_aseng.xml` de volta para `aseng.xml` e apaga o backup temporário; uma instalação futura da tradução cria um novo backup.
 
 > [!NOTE]
 > **Atualizações do aplicativo:** Sempre que a ASUS atualizar o GPU Tweak III, o arquivo de idioma original em inglês será reinstalado pelo próprio programa. Para continuar usando em português, basta executar o `Iniciar-Traducao.bat` novamente após a atualização.
@@ -74,14 +74,14 @@ Na instalação, o script salva o arquivo inglês como `_aseng.xml` na própria 
 1. Feche o GPU Tweak III.
 2. Abra a pasta de instalação, normalmente `C:\Program Files (x86)\ASUS\GPUTweakIII`.
 3. Se ainda não existir, faça uma cópia do arquivo original `aseng.xml` e renomeie a cópia para `_aseng.xml` na mesma pasta.
-4. Copie o `aseng.xml` deste pacote para a pasta do programa e confirme a substituição.
+4. Copie o `PT-BR.xml` deste pacote para a pasta do programa, renomeie para `aseng.xml` e confirme a substituição.
 5. Abra novamente o GPU Tweak III.
 
 ## 🔄 Restaurar o arquivo original
 
 Execute `Iniciar-Traducao.bat`, clique em **Restaurar inglês** e confirme a pasta do programa, se solicitado. O instalador copia `_aseng.xml` de volta para `aseng.xml`, exclui o backup após a restauração e pergunta se deseja abrir o programa.
 
-O backup é mantido na pasta do jogo. Não o apague se quiser poder restaurar o idioma original.
+O backup é mantido na pasta do programa. Não o apague se quiser poder restaurar o idioma original.
 
 ## 🏷️ Por que o arquivo se chama `aseng.xml`
 

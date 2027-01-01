@@ -23,6 +23,9 @@
 		<LIVEUPDATE IDS="532071" En="Última verificação:"/>
 		<LIVEUPDATE IDS="532073" En="Verificar agora"/>
 
+		<HOTPLUG IDS="208801" En="Alteração de hardware da placa de vídeo detectada. O GPU Tweak III precisa ser reiniciado para funcionar corretamente. Reiniciar agora?"/>
+		<HOTPLUG IDS="208802" En="Sim"/>
+		<HOTPLUG IDS="208803" En="Não"/>
 		<SHUTDOWN IDS="208603" En="Sobrecorrente no cabo detectada. O sistema será desligado após a\ncontagem regressiva. Salve seu trabalho agora."/>
 		<SHUTDOWN IDS="208604" En="Nota: O desligamento automático pode ser desativado nas Configurações."/>
 
@@ -237,6 +240,58 @@
 		<IDS_Main_Control_Arrange_TempTarget IDS="115001" En="Alvo de Temp. da GPU (°C)"/>
 		<IDS_Main_Control_Arrange_LoadLine IDS="115002" En="Linha de Carga (%)"/>
 		<IDS_Main_Control_Arrange_FrameRateTarget IDS="115003" En="Alvo de Taxa de Quadros (FPS)"/>
+	<!-- Home Dashboard Arrange: titles reuse the Home ProgressRing translations; units stay in layout XML. -->
+		<IDS_Main_Dashboard_Arrange_Power_Line1 IDS="111201" En="Energia"/>
+		<IDS_Main_Dashboard_Arrange_Power_Line2 IDS="111202" En="da GPU"/>
+		<IDS_Main_Dashboard_Arrange_GpuVoltage_Line1 IDS="111204" En="Tensão"/>
+		<IDS_Main_Dashboard_Arrange_GpuVoltage_Line2 IDS="111205" En="da GPU"/>
+		<IDS_Main_Dashboard_Arrange_MemoryVoltage_Line1 IDS="111207" En="Tensão"/>
+		<IDS_Main_Dashboard_Arrange_MemoryVoltage_Line2 IDS="111208" En="da Memória"/>
+		<IDS_Main_Dashboard_Arrange_Vddci_Line1 IDS="111210" En="Tensão"/>
+		<IDS_Main_Dashboard_Arrange_Vddci_Line2 IDS="111211" En="VDDCI"/>
+		<IDS_Main_Dashboard_Arrange_MinGpuVoltage_Line1 IDS="111213" En="Tensão Mín."/>
+		<IDS_Main_Dashboard_Arrange_MinGpuVoltage_Line2 IDS="111214" En="da GPU"/>
+		<IDS_Main_Dashboard_Arrange_MaxGpuVoltage_Line1 IDS="111216" En="Tensão Máx."/>
+		<IDS_Main_Dashboard_Arrange_MaxGpuVoltage_Line2 IDS="111217" En="da GPU"/>
+		<IDS_Main_Dashboard_Arrange_Voltage0V95_Line1 IDS="111219" En="Tensão"/>
+		<IDS_Main_Dashboard_Arrange_Voltage0V95_Line2 IDS="111220" En="0.95"/>
+		<IDS_Main_Dashboard_Arrange_Voltage1V8_Line1 IDS="111222" En="Tensão"/>
+		<IDS_Main_Dashboard_Arrange_Voltage1V8_Line2 IDS="111223" En="1.8"/>
+		<IDS_Main_Dashboard_Arrange_Voltage3V3_Line1 IDS="111225" En="Tensão"/>
+		<IDS_Main_Dashboard_Arrange_Voltage3V3_Line2 IDS="111226" En="3.3"/>
+		<IDS_Main_Dashboard_Arrange_GpuClock_Line1 IDS="111228" En="Clock"/>
+		<IDS_Main_Dashboard_Arrange_GpuClock_Line2 IDS="111229" En="da GPU"/>
+		<IDS_Main_Dashboard_Arrange_MemoryClock_Line1 IDS="111231" En="Clock"/>
+		<IDS_Main_Dashboard_Arrange_MemoryClock_Line2 IDS="111232" En="da Memória"/>
+		<IDS_Main_Dashboard_Arrange_PowerFrequency_Line1 IDS="111234" En="Frequência"/>
+		<IDS_Main_Dashboard_Arrange_PowerFrequency_Line2 IDS="111235" En="de Energia"/>
+		<IDS_Main_Dashboard_Arrange_DisplayRefreshRate_Line1 IDS="111237" En="Taxa de Atualização"/>
+		<IDS_Main_Dashboard_Arrange_DisplayRefreshRate_Line2 IDS="111238" En="da Tela"/>
+		<IDS_Main_Dashboard_Arrange_VrmClock_Line1 IDS="111240" En="Clock"/>
+		<IDS_Main_Dashboard_Arrange_VrmClock_Line2 IDS="111241" En="VRM"/>
+		<IDS_Main_Dashboard_Arrange_Fan1Speed_Line1 IDS="111243" En="Veloc. do Fan"/>
+		<IDS_Main_Dashboard_Arrange_Fan1Speed_Line2 IDS="111244" En="(Laterais)"/>
+		<IDS_Main_Dashboard_Arrange_Fan2Speed_Line1 IDS="111246" En="Veloc. do Fan"/>
+		<IDS_Main_Dashboard_Arrange_Fan2Speed_Line2 IDS="111247" En="(Central)"/>
+		<IDS_Main_Dashboard_Arrange_ExtFanSpeed_Line1 IDS="111249" En="Veloc. do"/>
+		<IDS_Main_Dashboard_Arrange_ExtFanSpeed_Line2 IDS="111250" En="Fan Ext."/>
+		<IDS_Main_Dashboard_Arrange_ExtFan2Speed_Line1 IDS="111252" En="Veloc. do"/>
+		<IDS_Main_Dashboard_Arrange_ExtFan2Speed_Line2 IDS="111253" En="Fan Ext. 2"/>
+		<IDS_Main_Dashboard_Arrange_GpuTemp_Line1 IDS="111255" En="Temp."/>
+		<IDS_Main_Dashboard_Arrange_GpuTemp_Line2 IDS="111256" En="da GPU"/>
+		<IDS_Main_Dashboard_Arrange_LoadLine_Line1 IDS="111258" En="Linha"/>
+		<IDS_Main_Dashboard_Arrange_LoadLine_Line2 IDS="111259" En="de Carga"/>
+		<IDS_Main_Dashboard_Arrange_FrameRateTarget_Line1 IDS="111261" En="Alvo de Taxa"/>
+		<IDS_Main_Dashboard_Arrange_FrameRateTarget_Line2 IDS="111262" En="de Quadros"/>
+		<IDS_Main_Dashboard_Arrange_InputVoltage_Line1 IDS="111264" En="Tensão"/>
+		<IDS_Main_Dashboard_Arrange_InputVoltage_Line2 IDS="111265" En="de Entrada"/>
+		<IDS_Main_Dashboard_Arrange_TotalPowerConsumption_Line1 IDS="111267" En="Consumo Total"/>
+		<IDS_Main_Dashboard_Arrange_TotalPowerConsumption_Line2 IDS="111268" En="de Energia"/>
+		<IDS_Main_Dashboard_Arrange_Fan3Speed_Line1 IDS="111282" En="Veloc. do"/>
+		<IDS_Main_Dashboard_Arrange_Fan3Speed_Line2 IDS="111283" En="Fan 3"/>
+		<IDS_Main_Dashboard_Arrange_Fan4Speed_Line1 IDS="111285" En="Veloc. do"/>
+		<IDS_Main_Dashboard_Arrange_Fan4Speed_Line2 IDS="111286" En="Fan 4"/>
+
 		<!-- TOOLS -->
 		<!-- Added 20220228  -->
 		<IDS_TOOLS_Furmark_Tip IDS="130101" HasTip="Teste a estabilidade e o desempenho usando a Edição ROG do\nFurMark, a popular ferramenta de teste de estresse de placa de vídeo." Tip="Teste a estabilidade e o desempenho usando a Edição ROG do\nFurMark, a popular ferramenta de teste de estresse de placa de vídeo."/>
@@ -282,6 +337,7 @@
 		<!-- Added 20220228  end-->
 		<IDS_Setting_General_Applying_Startup IDS="510016" En="Aplicar configurações anteriores ao iniciar o programa"/>
 		<IDS_Setting_General_Notification_Window IDS="510019" En="Janelas de notificação"/>
+		<IDS_Setting_General_Level_Sense IDS="510030" En="Level Sense"/>
 		<IDS_Setting_General_Mouse_Step IDS="510022" En="Sensibilidade do mouse"/>
 		<IDS_Setting_General_units IDS="510027" En="unidades"/>
 		<IDS_Setting_General_REGIONAL_SETTINGS IDS="520003" En="CONFIGURAÇÕES REGIONAIS"/>
@@ -384,7 +440,7 @@
 		<IDS_HOME_Import_ProfilRcandidate IDS="60100" En="Selecione um arquivo para importar"/>
 		<IDS_HOME_Import_UseProfile IDS="60014" En="Escolha o perfil que você deseja importar:"/>
 		<IDS_HOME_Import_Choose_Setting IDS="60055" En="Placa de vídeo"/>
-		<IDS_HOME_Import_Choose_OSD_Profile IDS="60068" En=" Esolha o perfil que você deseja importar"/>
+		<IDS_HOME_Import_Choose_OSD_Profile IDS="60068" En="Escolha o perfil que você deseja importar"/>
 		<IDS_HOME_Import_Browse IDS="60069" En="Procurar"/>
 		<IDS_HOME_Import_Chosen_OSD_Profile IDS="60072" En="Perfil OSD selecionado:"/>
 		<IDS_HOME_Import_Check_OSD_Profile IDS="60076" En="Ver uma prévia do perfil OSD"/>
@@ -512,6 +568,7 @@
 		<IDS_GPU_Boost_dlg_DRIVERPROFILE IDS="243065" En="PERFIL DO DRIVER"/>
 		<IDS_GPU_Boost_dlg_PREVSETTING_Tip IDS="243066" HasTip="Reverte a curva VF para a última configuração antes de fechar \nesta janela. Esta opção é melhor utilizada para recuperar uma \ncurva se o programa travar durante o teste." Tip="Reverte a curva VF para a última configuração antes de fechar \nesta janela. Esta opção é melhor utilizada para recuperar uma \ncurva se o programa travar durante o teste."/>
 		<IDS_GPU_Boost_dlg_PREVSETTING IDS="243067" En="CONFIGURAÇÃO ANTERIOR"/>
+		<IDS_GPU_Boost_dlg_UNDERVOLTAGE IDS="243069" En="UNDERVOLT"/>
 		<IDS_GPU_Boost_dlg_SelectionControls IDS="243013" En="Controles de Seleção"/>
 		<IDS_GPU_Boost_dlg_SinglePoint IDS="243016" En="Selecionar ponto único:"/>
 		<IDS_GPU_Boost_dlg_ClickPoint IDS="244000" En="Clicar em um ponto"/>
@@ -560,7 +617,7 @@
 		<IDS_UserDefine_dlg_SaveScreen IDS="215007" En="Você quer sair desta tela sem salvar?"/>
 		<IDS_UserDefine_dlg_Save IDS="216006" En="Configurações salvas."/>
 		<IDS_UserDefine_dlg_Detecting IDS="214006" En="Detectando..."/>
-		<IDS_UserDefine_dlg_WorkingRange IDS="214012" En="Faixa operacional do fan externa:"/>
+		<IDS_UserDefine_dlg_WorkingRange IDS="214012" En="Faixa operacional do fan externo:"/>
 		<IDS_UserDefine_dlg_FanCancel IDS="2040020" En="Cancelar"/>
 		<IDS_UserDefine_dlg_FanSave IDS="2040030" En="Salvar"/>
 		<IDS_UserDefine_dlg_Fan_1_SETTING IDS="220001" En="CONFIGURAÇÕES DE VENTOINHA DEFINIDAS PELO USUÁRIO"/>
@@ -592,7 +649,7 @@
 		<IDS_UserDefine_dlg_ExtFan_SETTING IDS="250001" En="CONFIGURAÇÕES DA VENTOINHA EXTERNA"/>
 		<IDS_UserDefine_dlg_ExtFan_Period IDS="250003" En="Período de atualização da veloc. do fan:"/>
 		<IDS_UserDefine_dlg_ExtFan_TemperatureHysteresis IDS="250011" En="Histerese de temperatura:"/>
-		<IDS_UserDefine_dlg_ExtFan_Based_On IDS="250019" En="Processador selecionado para \ncontrole de temperatura do fan externa:" HasTip="Se GPU ou CPU for selecionado, os fans externos controlarão a velocidade baseando-se apenas na temperatura desse processador. Se AMBOS for selecionado, a velocidade será baseada no ponto médio entre a temperatura dos processadores." Tip="Se GPU ou CPU for selecionado, os fans externos controlarão a velocidade baseando-se apenas na temperatura desse processador. Se AMBOS for selecionado, a velocidade será baseada no ponto médio entre a temperatura dos processadores."/>
+		<IDS_UserDefine_dlg_ExtFan_Based_On IDS="250019" En="Processador selecionado para \ncontrole de temperatura do fan externo:" HasTip="Se GPU ou CPU for selecionado, os fans externos controlarão a velocidade baseando-se apenas na temperatura desse processador. Se AMBOS for selecionado, a velocidade será baseada no ponto médio entre a temperatura dos processadores." Tip="Se GPU ou CPU for selecionado, os fans externos controlarão a velocidade baseando-se apenas na temperatura desse processador. Se AMBOS for selecionado, a velocidade será baseada no ponto médio entre a temperatura dos processadores."/>
 		<IDS_UserDefine_dlg_ExtFan_Auto_Calibration IDS="250023" En="Calibração Automática do Fan"/>
 		<IDS_UserDefine_dlg_ExtFan_START IDS="250024" En="INICIAR"/>
 		<IDS_UserDefine_dlg_ExtFan_Speed IDS="252001" En="Veloc. do Fan Ext. (%)"/>
@@ -942,6 +999,9 @@
 	</GPUZ>
 	<!-- Monitor -->
 	<Monitor>
+		<HOTPLUG IDS="9027" En="Alteração de hardware da placa de vídeo detectada. O Monitor precisa ser reiniciado para funcionar corretamente. Reiniciar agora?"/>
+		<HOTPLUG IDS="9029" En="Sim"/>
+		<HOTPLUG IDS="9030" En="Não"/>
 		<!-- Added 20220228 - Adjusted English -->
 		<IDS_Monitor_Tip_CloseBtn IDS="3001" HasTip="Fechar janela" Tip="Fechar janela"/>
 		<IDS_Monitor_Tip_MaxBtn IDS="3002" HasTip="Maximizar janela" Tip="Maximizar janela"/>
